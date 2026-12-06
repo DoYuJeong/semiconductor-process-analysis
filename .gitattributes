@@ -1,0 +1,4 @@
+*.ipynb -text
+*.pptx binary
+*.mp4 binary
+*.png binary

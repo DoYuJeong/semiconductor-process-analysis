@@ -1,0 +1,13 @@
+# Dependency inventory from the original notebooks; original versions were not supplied.
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+imbalanced-learn
+statsmodels
+yellowbrick
+graphviz
+ipython
+jupyterlab

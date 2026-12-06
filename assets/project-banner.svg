@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-label="반도체 공정 데이터 분석 프로젝트">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0D2037"/><stop offset="1" stop-color="#173E4D"/></linearGradient></defs>
+<rect width="1600" height="400" rx="20" fill="url(#b)"/>
+<g fill="none" stroke="#6EDBC7" opacity=".13"><circle cx="1340" cy="195" r="149"/><circle cx="1340" cy="195" r="106"/><path d="M1190 195H1490M1340 46V344M1233 90L1448 302M1233 302L1448 90"/></g>
+<g font-family="Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="62" y="65" fill="#8ADCC9" font-size="18" letter-spacing="3">POSCO AI BIGDATA · 24TH · TEAM B1</text>
+<text x="58" y="145" fill="#F4F8FC" font-size="51" font-weight="700">반도체 공정 데이터를 분석하고,</text>
+<text x="58" y="214" fill="#F4F8FC" font-size="51" font-weight="700">수율 개선의 실마리를 찾다.</text>
+<text x="62" y="270" fill="#ACC6D2" font-size="21">데이터 전처리 · 파생변수 생성 · 공정 조건 분석</text>
+<rect x="62" y="310" width="399" height="40" rx="8" fill="#1F545A"/>
+<text x="82" y="337" fill="#A2E5D5" font-size="17">도유정의 개인 담당 영역을 중심으로 정리</text>
+<text x="1162" y="373" fill="#A4BEC9" font-size="15">PROCESS → DATA → INSIGHT</text>
+</g>
+<g fill="#6EDBC7"><circle cx="1340" cy="195" r="9"/><circle cx="1340" cy="89" r="5"/><circle cx="1446" cy="195" r="5"/><circle cx="1265" cy="270" r="5"/></g>
+<rect y="394" width="1600" height="6" fill="#49C9B4"/>
+</svg>

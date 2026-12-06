@@ -1,0 +1,98 @@
+[
+  {
+    "source": "B1_빅데이터프로젝트_0.결측치.ipynb",
+    "repository_path": "notebooks/00_merge_and_path_features.ipynb",
+    "sha256": "caff0d5e7d3c7cba4272564218abbb49c33e5a21937ff1e6bdd9f153b23bb6f3",
+    "bytes": 139124
+  },
+  {
+    "source": "B1_빅데이터프로젝트_0.전처리.ipynb",
+    "repository_path": "notebooks/01_process_condition_features.ipynb",
+    "sha256": "444e6217633af6e7590675de39c448d484f5c78ec6b5d45993b8308e53ce8db0",
+    "bytes": 89328
+  },
+  {
+    "source": "B1_빅데이터프로젝트_1-1.안정성.ipynb",
+    "repository_path": "notebooks/02_process_stability_control_charts.ipynb",
+    "sha256": "5e444f859bab9cf6229edc50435b243580fb7c564b62a84aee5901c5ffee7485",
+    "bytes": 14150357
+  },
+  {
+    "source": "B1_빅데이터프로젝트_1-2.안정성.ipynb",
+    "repository_path": "notebooks/03_process_stability_summary.ipynb",
+    "sha256": "656ebfd4d50c1ebe4208881114a10357bca9b3ef903de3f412c6fff7dbd4d2ba",
+    "bytes": 100969
+  },
+  {
+    "source": "B1_빅데이터프로젝트_10.KNN.ipynb",
+    "repository_path": "notebooks/12_knn.ipynb",
+    "sha256": "aa04583b3fa0315f47abc2d1cc65d6e477d71475ac27f14f6732841db3d33ed4",
+    "bytes": 88028
+  },
+  {
+    "source": "B1_빅데이터프로젝트_11.t-test.ipynb",
+    "repository_path": "notebooks/13_statistical_tests.ipynb",
+    "sha256": "c1cf2cb4ab8b0e567867426304b429440c2f3319251110b7e058c9a113103006",
+    "bytes": 297121
+  },
+  {
+    "source": "B1_빅데이터프로젝트_2.부하.ipynb",
+    "repository_path": "notebooks/04_process_load_analysis.ipynb",
+    "sha256": "97b0c265d2d0895f0044d9b99a62c74120f30f99430ed89166e93c8cbe9cc2d9",
+    "bytes": 45347
+  },
+  {
+    "source": "B1_빅데이터프로젝트_3.최적경로.ipynb",
+    "repository_path": "notebooks/05_optimal_path_search.ipynb",
+    "sha256": "692bdde9b356c3d3a2b721a14d5905cd584821d293a28e06ae56b89801766946",
+    "bytes": 110166
+  },
+  {
+    "source": "B1_빅데이터프로젝트_4.최적구간.ipynb",
+    "repository_path": "notebooks/06_optimal_condition_ranges.ipynb",
+    "sha256": "54cf348e1da9ea738fd990669a6f50c17b0f206624d17d8d1a519cc0bb4633ee",
+    "bytes": 693819
+  },
+  {
+    "source": "B1_빅데이터프로젝트_5.LG.ipynb",
+    "repository_path": "notebooks/07_logistic_regression.ipynb",
+    "sha256": "7386d1f7ce3c0598ee0f064b27a6fea8e6ae6f4bb3d73d694c368abae7cf70a7",
+    "bytes": 114564
+  },
+  {
+    "source": "B1_빅데이터프로젝트_6.DT.ipynb",
+    "repository_path": "notebooks/08_decision_tree.ipynb",
+    "sha256": "df3f6cf97f58a8e18a12881dbd2ff74dfb8ae7c7e6d70d483b690c515bc43165",
+    "bytes": 13562901
+  },
+  {
+    "source": "B1_빅데이터프로젝트_7.RF.ipynb",
+    "repository_path": "notebooks/09_random_forest.ipynb",
+    "sha256": "b1b1678c68ad8f57eff8d923d102b7d1becc8075dd0697be84a6d9fd389fc91b",
+    "bytes": 77580
+  },
+  {
+    "source": "B1_빅데이터프로젝트_8.SVM.ipynb",
+    "repository_path": "notebooks/10_svm.ipynb",
+    "sha256": "2760c843ebbd52c1db3a71801ce76276c6d0cbeec5d0823bba0e5b2de493ca50",
+    "bytes": 61476
+  },
+  {
+    "source": "B1_빅데이터프로젝트_9.XGB.ipynb",
+    "repository_path": "notebooks/11_gradient_boosting.ipynb",
+    "sha256": "df6f0519b69f64034f741331acdffa95399f443affec628bded6616240369f53",
+    "bytes": 138942
+  },
+  {
+    "source": "B1_빅데이터프로젝트_발표자료.pptx",
+    "repository_path": "docs/project_presentation.pptx",
+    "sha256": "d9c85324421b047da7a06598bb358e4a4e235c3ee569711cde182faafa8f7bf0",
+    "bytes": 86914430
+  },
+  {
+    "source": "B1_빅데이터프로젝트_시연영상.mp4",
+    "repository_path": "docs/demo.mp4",
+    "sha256": "79b9d3b083f9ed6087e5963a39211f5d1986734ebf204a935a31949da8796663",
+    "bytes": 12229226
+  }
+]
