@@ -82,17 +82,5 @@
     "repository_path": "notebooks/11_gradient_boosting.ipynb",
     "sha256": "df6f0519b69f64034f741331acdffa95399f443affec628bded6616240369f53",
     "bytes": 138942
-  },
-  {
-    "source": "B1_빅데이터프로젝트_발표자료.pptx",
-    "repository_path": "docs/project_presentation.pptx",
-    "sha256": "d9c85324421b047da7a06598bb358e4a4e235c3ee569711cde182faafa8f7bf0",
-    "bytes": 86914430
-  },
-  {
-    "source": "B1_빅데이터프로젝트_시연영상.mp4",
-    "repository_path": "docs/demo.mp4",
-    "sha256": "79b9d3b083f9ed6087e5963a39211f5d1986734ebf204a935a31949da8796663",
-    "bytes": 12229226
   }
 ]
