@@ -15,8 +15,6 @@
 </p>
 
 <p align="center">
-  <a href="docs/project_presentation.pptx">발표자료</a> ·
-  <a href="docs/demo.mp4">시연 영상</a> ·
   <a href="notebooks">분석 노트북</a>
 </p>
 
@@ -80,7 +78,7 @@
 | 운전 조건 | `Line_CD`, `Selectivity`, `resist_target` 등 | 조건 변수 생성과 품질 관계 분석 |
 | 품질 정보 | `Target_195` | 불량 여부 분류 모델의 분석 대상 |
 
-저장소에는 당시 분석 노트북과 저장 출력, 발표자료, 시연 영상이 포함되어 있습니다. 원본·중간 CSV 데이터는 포함되어 있지 않습니다.
+저장소에는 당시 분석 노트북과 저장 출력이 포함되어 있습니다. 원본·중간 CSV 데이터는 포함되어 있지 않습니다.
 
 ### 처리 흐름
 
@@ -169,8 +167,6 @@ semiconductor-process-analysis/
 ├── data/
 │   └── README.md                     # 데이터 파일과 경로 안내
 └── docs/
-    ├── project_presentation.pptx      # 원본 발표자료
-    ├── demo.mp4                      # 원본 시연 영상
     ├── execution-guide.md            # 노트북별 실행 관련 문서
     └── source_manifest.json          # 원본 파일 대응표와 해시
 ```
