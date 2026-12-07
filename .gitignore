@@ -9,3 +9,5 @@ Thumbs.db
 *.csv
 *.xlsx
 *.xls
+/docs/project_presentation.pptx
+/docs/demo.mp4
